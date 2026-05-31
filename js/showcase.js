@@ -4,13 +4,8 @@
   const data = window.PORTFOLIO_DATA;
   if (!data) return;
 
-  function escapeHtml(str) {
-    const div = document.createElement("div");
-    div.textContent = str;
-    return div.innerHTML;
-  }
+  const { escapeHtml } = window.PortfolioUtils;
 
-  /* ?? Projects ?? */
   function renderProjects() {
     const grid = document.getElementById("projects-grid");
     if (!grid || !data.projects) return;
@@ -18,10 +13,10 @@
     grid.innerHTML = data.projects
       .map(
         (p, i) => `
-      <article class="project-card reveal${i > 0 ? " reveal--delay" : ""}" data-project-id="${p.id}">
-        <div class="project-card__visual project-card__visual--${p.id}">
+      <article class="project-card reveal${i > 0 ? " reveal--delay" : ""}" data-project-id="${escapeHtml(p.id)}">
+        <div class="project-card__visual project-card__visual--${escapeHtml(p.id)}">
           <img
-            src="${p.image}"
+            src="${escapeHtml(p.image)}"
             alt="${escapeHtml(p.imageAlt)}"
             loading="lazy"
             decoding="async"
@@ -35,17 +30,23 @@
           <p class="project-card__desc">${escapeHtml(p.description)}</p>
           <ul class="tag-list" aria-label="Technologies">${p.stack.slice(0, 5).map((t) => `<li>${escapeHtml(t)}</li>`).join("")}</ul>
           <div class="project-card__actions">
-            <a href="${p.github}" class="btn ghost" target="_blank" rel="noopener noreferrer">
+            <a href="${escapeHtml(p.github)}" class="btn ghost" target="_blank" rel="noopener noreferrer">
               <i class="fab fa-github" aria-hidden="true"></i> GitHub
             </a>
             ${
               p.demo
-                ? `<a href="${p.demo}" class="btn ghost" target="_blank" rel="noopener noreferrer">
+                ? `<a href="${escapeHtml(p.demo)}" class="btn ghost" target="_blank" rel="noopener noreferrer">
               <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live Demo
             </a>`
                 : ""
             }
-            <button type="button" class="btn primary" data-arch-btn="${p.id}">
+            <button
+              type="button"
+              class="btn primary"
+              data-arch-btn="${escapeHtml(p.id)}"
+              aria-haspopup="dialog"
+              aria-controls="archModal"
+            >
               Architecture
             </button>
           </div>
@@ -57,12 +58,11 @@
     grid.querySelectorAll("[data-arch-btn]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const project = data.projects.find((p) => p.id === btn.getAttribute("data-arch-btn"));
-        if (project && window.ProjectModal) window.ProjectModal.open(project);
+        if (project && window.ProjectModal) window.ProjectModal.open(project, btn);
       });
     });
   }
 
-  /* ?? Experience ?? */
   function renderTimeline() {
     const container = document.getElementById("experience-timeline");
     if (!container || !data.experience) return;
@@ -76,7 +76,7 @@
           <span class="timeline-item__company">${escapeHtml(item.company)}</span>
           ${item.current ? '<span class="timeline-item__badge">Current</span>' : ""}
         </div>
-        <p class="timeline-item__meta">${escapeHtml(item.period)} ù ${escapeHtml(item.location)}</p>
+        <p class="timeline-item__meta">${escapeHtml(item.period)} &middot; ${escapeHtml(item.location)}</p>
         <ul class="timeline-item__list">
           ${item.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join("")}
         </ul>
@@ -86,39 +86,12 @@
       .join("");
   }
 
-  /* ?? Skills Dashboard ?? */
   function renderSkills() {
     const container = document.getElementById("skills-dashboard");
-    if (!container || !data.skills) return;
-
-    const categories = Object.entries(data.skills);
-    container.classList.add("skills-dashboard--five");
-
-    container.innerHTML = categories
-      .map(
-        ([name, items]) => `
-      <div class="skill-category reveal">
-        <h3 class="skill-category__title">${escapeHtml(name)}</h3>
-        ${items
-          .map(
-            (skill) => `
-          <div class="skill-meter">
-            <div class="skill-meter__row">
-              <span class="skill-meter__name">${escapeHtml(skill.name)}</span>
-              <span class="skill-meter__value">${skill.level}%</span>
-            </div>
-            <div class="skill-meter__track" role="progressbar" aria-valuenow="${skill.level}" aria-valuemin="0" aria-valuemax="100" aria-label="${escapeHtml(skill.name)}">
-              <div class="skill-meter__fill" data-level="${skill.level}"></div>
-            </div>
-          </div>`
-          )
-          .join("")}
-      </div>`
-      )
-      .join("");
+    if (!container || !data.skills || !window.renderSkills) return;
+    window.renderSkills(container, data.skills, { variant: "dashboard" });
   }
 
-  /* ?? Architecture Patterns ?? */
   async function renderArchitecture() {
     const container = document.getElementById("architecture-patterns");
     if (!container || !data.architecturePatterns) return;
@@ -126,7 +99,7 @@
     container.innerHTML = data.architecturePatterns
       .map(
         (pattern) => `
-      <details class="arch-panel reveal" data-pattern-id="${pattern.id}">
+      <details class="arch-panel reveal" data-pattern-id="${escapeHtml(pattern.id)}">
         <summary>
           <div>
             <h3 class="arch-panel__title">${escapeHtml(pattern.title)}</h3>
@@ -135,7 +108,7 @@
           <i class="fas fa-chevron-down arch-panel__chevron" aria-hidden="true"></i>
         </summary>
         <div class="arch-panel__body">
-          <div class="arch-panel__diagram" data-mermaid-id="${pattern.id}"></div>
+          <div class="arch-panel__diagram" data-mermaid-id="${escapeHtml(pattern.id)}"></div>
           ${pattern.details
             .map(
               (d) => `
@@ -163,7 +136,6 @@
     });
   }
 
-  /* ?? Achievements ?? */
   function renderAchievements() {
     const container = document.getElementById("achievements-grid");
     if (!container || !data.achievements) return;
@@ -186,7 +158,6 @@
     renderSkills();
     renderAchievements();
     renderArchitecture();
-
-    if (window.initRevealAnimations) window.initRevealAnimations();
+    window.initRevealAnimations?.();
   });
 })();

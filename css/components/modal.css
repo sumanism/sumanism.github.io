@@ -114,3 +114,19 @@
 body.modal-open {
   overflow: hidden;
 }
+
+@media (max-width: 640px) {
+  .arch-modal__header,
+  .arch-modal__body {
+    padding: var(--space-4);
+  }
+
+  .arch-modal {
+    width: calc(100vw - var(--space-4));
+    max-height: calc(100dvh - var(--space-4));
+  }
+
+  .arch-modal__body {
+    max-height: calc(100dvh - 6rem);
+  }
+}

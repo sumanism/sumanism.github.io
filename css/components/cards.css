@@ -19,8 +19,18 @@
   border-color: var(--color-border-subtle);
   border-left-color: var(--color-accent);
   background: var(--color-surface-glass-hover);
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-md);
+}
+
+@media (hover: hover) {
+  .glass-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+
+  .skill-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
 }
 
 .glass-card__header {
@@ -63,8 +73,6 @@
 
 .skill-card:hover {
   border-top-color: var(--color-accent);
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-md);
 }
 
 .skill-card h3 {

@@ -8,12 +8,9 @@
   const subtitleEl = dialog.querySelector("[data-modal-subtitle]");
   const bodyEl = dialog.querySelector("[data-modal-body]");
   const closeBtn = dialog.querySelector("[data-modal-close]");
-
-  function escapeHtml(str) {
-    const div = document.createElement("div");
-    div.textContent = str;
-    return div.innerHTML;
-  }
+  const { escapeHtml, trapFocus } = window.PortfolioUtils;
+  let releaseFocusTrap = null;
+  let triggerEl = null;
 
   function buildSection(label, content, isDiagram, isOpen) {
     const inner = isDiagram
@@ -45,7 +42,10 @@
     container.removeAttribute("data-mermaid-source");
   }
 
-  async function openProjectModal(project) {
+  async function openProjectModal(project, sourceButton) {
+    if (!project) return;
+
+    triggerEl = sourceButton || document.activeElement;
     titleEl.textContent = project.title;
     subtitleEl.textContent = project.tagline;
 
@@ -66,6 +66,7 @@
 
     dialog.showModal();
     document.body.classList.add("modal-open");
+    releaseFocusTrap = trapFocus(dialog);
 
     const diagramEls = bodyEl.querySelectorAll("[data-mermaid-source]");
     for (const el of diagramEls) {
@@ -75,9 +76,12 @@
   }
 
   function closeModal() {
+    releaseFocusTrap?.();
+    releaseFocusTrap = null;
     dialog.close();
     document.body.classList.remove("modal-open");
     bodyEl.innerHTML = "";
+    if (triggerEl && typeof triggerEl.focus === "function") triggerEl.focus();
   }
 
   closeBtn.addEventListener("click", closeModal);
@@ -93,8 +97,11 @@
   });
 
   dialog.addEventListener("cancel", () => {
+    releaseFocusTrap?.();
+    releaseFocusTrap = null;
     document.body.classList.remove("modal-open");
     bodyEl.innerHTML = "";
+    triggerEl?.focus?.();
   });
 
   window.ProjectModal = { open: openProjectModal, close: closeModal };

@@ -1,0 +1,95 @@
+/* ===== NAV CONTACT DROPDOWN ===== */
+.nav-contact {
+  position: relative;
+}
+
+.nav-contact__trigger {
+  padding: var(--space-2) var(--space-3);
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-text-muted);
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: color var(--transition-base);
+}
+
+.nav-contact__trigger:hover,
+.nav-contact__trigger:focus-visible,
+.nav-contact__trigger[aria-expanded="true"] {
+  color: var(--color-accent);
+}
+
+.nav-contact__menu {
+  position: absolute;
+  top: calc(100% + var(--space-2));
+  right: 0;
+  z-index: 110;
+  min-width: 14rem;
+  padding: var(--space-2);
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+
+.nav-contact__menu[hidden] {
+  display: none;
+}
+
+.nav-contact__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  font-size: var(--text-sm);
+  border-radius: var(--radius-sm);
+  transition:
+    color var(--transition-base),
+    background var(--transition-base);
+}
+
+.nav-contact__item:hover,
+.nav-contact__item:focus-visible {
+  color: var(--color-accent);
+  background: rgba(94, 234, 212, 0.06);
+}
+
+.nav-contact__item i {
+  width: 1rem;
+  text-align: center;
+  color: var(--color-accent);
+}
+
+.nav-contact__meta {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  margin-top: var(--space-1);
+}
+
+@media (max-width: 768px) {
+  .nav-contact {
+    width: 100%;
+  }
+
+  .nav-contact__trigger {
+    width: 100%;
+    text-align: left;
+    padding: var(--space-3) 0;
+    font-size: var(--text-base);
+  }
+
+  .nav-contact__menu {
+    position: static;
+    width: 100%;
+    margin-top: var(--space-2);
+    box-shadow: none;
+    border: 1px solid var(--color-border-subtle);
+  }
+}

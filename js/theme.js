@@ -9,6 +9,7 @@
     localStorage.setItem("theme", theme);
     updateIcon(theme);
     updateThemeColor(theme);
+    updateToggleState(theme);
   }
 
   function updateIcon(theme) {
@@ -20,6 +21,12 @@
   function updateThemeColor(theme) {
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute("content", THEME_COLORS[theme] || THEME_COLORS.dark);
+  }
+
+  function updateToggleState(theme) {
+    const btn = document.getElementById("themeToggle");
+    if (!btn) return;
+    btn.setAttribute("aria-pressed", theme === "light" ? "true" : "false");
   }
 
   function toggleTheme() {

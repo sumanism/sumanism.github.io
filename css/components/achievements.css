@@ -29,7 +29,12 @@
 
 .achievement-card:hover {
   border-color: var(--color-border-accent);
-  transform: translateY(-2px);
+}
+
+@media (hover: hover) {
+  .achievement-card:hover {
+    transform: translateY(-2px);
+  }
 }
 
 .achievement-card__metric {

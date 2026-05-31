@@ -1,18 +1,47 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="dark" class="no-js">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Saurav Suman — Backend Engineer showcase. Distributed systems, AI platforms, and production-grade infrastructure." />
   <meta name="theme-color" content="#0a0e17" />
+  <meta name="author" content="Saurav Suman" />
+  <link rel="canonical" href="https://sumanism.github.io/" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Saurav Suman | Backend Engineer" />
+  <meta property="og:description" content="Backend engineer building distributed systems, AI platforms, and production infrastructure." />
+  <meta property="og:url" content="https://sumanism.github.io/" />
+  <meta property="og:image" content="https://sumanism.github.io/assets/projects/interviewflowai.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Saurav Suman | Backend Engineer" />
+  <meta name="twitter:description" content="Backend engineer building distributed systems, AI platforms, and production infrastructure." />
   <title>Saurav Suman | Backend Engineer</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/showcase.css" />
   <link rel="stylesheet" href="css/pages/home.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script>document.documentElement.classList.remove("no-js");</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Saurav Suman",
+    "jobTitle": "Backend Engineer",
+    "url": "https://sumanism.github.io/",
+    "email": "sauravsuman11021709@gmail.com",
+    "telephone": "+919955254901",
+    "sameAs": [
+      "https://github.com/sumanism",
+      "https://www.linkedin.com/in/sauravsuman1102/"
+    ],
+    "knowsAbout": ["Java", "Spring Boot", "Kafka", "Docker", "Kubernetes", "Microservices"]
+  }
+  </script>
 </head>
 <body>
 
@@ -34,12 +63,43 @@
 
   <nav class="nav" id="nav" aria-label="Primary navigation">
     <a href="#home" class="active">Home</a>
-    <a href="#projects">Work</a>
+    <a href="#projects">Projects</a>
     <a href="about.html">About</a>
     <a href="resume.html">Resume</a>
-    <a href="mailto:sauravsuman11021709@gmail.com">Contact</a>
+    <div class="nav-contact">
+      <button
+        type="button"
+        class="nav-contact__trigger"
+        id="contactTrigger"
+        aria-expanded="false"
+        aria-haspopup="true"
+        aria-controls="contactMenu"
+      >
+        Contact
+      </button>
+      <div class="nav-contact__menu" id="contactMenu" role="menu" hidden>
+        <a href="tel:+919955254901" class="nav-contact__item" role="menuitem">
+          <i class="fas fa-phone" aria-hidden="true"></i>
+          <span>Call<span class="nav-contact__meta">+91 9955254901</span></span>
+        </a>
+        <a href="mailto:sauravsuman11021709@gmail.com" class="nav-contact__item" role="menuitem">
+          <i class="fas fa-envelope" aria-hidden="true"></i>
+          <span>Email<span class="nav-contact__meta">sauravsuman11021709@gmail.com</span></span>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/sauravsuman1102/"
+          class="nav-contact__item"
+          role="menuitem"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+          <span>LinkedIn</span>
+        </a>
+      </div>
+    </div>
 
-    <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle color theme">
+    <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">
       <i class="fas fa-moon" aria-hidden="true"></i>
     </button>
   </nav>
@@ -53,7 +113,6 @@
   <!-- Hero -->
   <section class="hero" id="home" aria-labelledby="hero-heading">
     <div class="hero-bg" aria-hidden="true">
-      <canvas id="particleCanvas" class="hero-particles"></canvas>
       <div class="hero-gradient"></div>
     </div>
 
@@ -68,6 +127,7 @@
             height="260"
             fetchpriority="high"
             decoding="async"
+            onerror="this.classList.add('is-fallback')"
           />
         </div>
       </div>
@@ -109,7 +169,10 @@
           </a>
         </div>
 
-        <div class="socials" aria-label="Social links">
+        <div class="socials" aria-label="Contact and social links">
+          <a href="tel:+919955254901" aria-label="Call +91 9955254901">
+            <i class="fas fa-phone" aria-hidden="true"></i>
+          </a>
           <a href="https://www.linkedin.com/in/sauravsuman1102/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
             <i class="fab fa-linkedin-in" aria-hidden="true"></i>
           </a>
@@ -126,10 +189,7 @@
       </div>
     </div>
 
-    <p class="hero-scroll-hint" aria-hidden="true">
-      scroll
-      <span></span>
-    </p>
+    <p class="hero-scroll-hint" aria-hidden="true">scroll</p>
   </section>
 
   <!-- Featured Projects -->
@@ -143,7 +203,23 @@
           documented architecture and clear engineering trade-offs.
         </p>
       </header>
-      <div class="projects-grid" id="projects-grid"></div>
+      <div class="projects-grid" id="projects-grid">
+        <article class="project-card project-card--static">
+          <h3 class="project-card__title">InterviewFlow AI</h3>
+          <p class="project-card__desc">Voice-first AI mock interview platform with FastAPI, Next.js, and async workers.</p>
+          <a href="https://github.com/sumanism/InterviewFlowAI" class="link-hover" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </article>
+        <article class="project-card project-card--static">
+          <h3 class="project-card__title">ECA2 CDP</h3>
+          <p class="project-card__desc">AI-powered customer data platform for segmentation, campaigns, and flows.</p>
+          <a href="https://github.com/sumanism/ECA2" class="link-hover" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </article>
+        <article class="project-card project-card--static">
+          <h3 class="project-card__title">InsightPulse</h3>
+          <p class="project-card__desc">UI-driven RAG knowledge base with FAISS, LangChain, and Streamlit.</p>
+          <a href="https://github.com/sumanism/PDT_Analyzer" class="link-hover" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -203,6 +279,9 @@
       <a href="#projects">Projects</a>
       <a href="about.html">About</a>
       <a href="resume.html">Resume</a>
+      <a href="tel:+919955254901">Call</a>
+      <a href="mailto:sauravsuman11021709@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/sauravsuman1102/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <a href="https://github.com/sumanism" target="_blank" rel="noopener noreferrer">GitHub</a>
     </nav>
   </div>
@@ -222,17 +301,19 @@
   <div class="arch-modal__body" data-modal-body></div>
 </dialog>
 
-<script src="js/data/projects.js"></script>
-<script src="js/data/experience.js"></script>
-<script src="js/data/skills.js"></script>
-<script src="js/data/achievements.js"></script>
-<script src="js/data/architecture-patterns.js"></script>
+<script src="js/data/projects.js" defer></script>
+<script src="js/data/experience.js" defer></script>
+<script src="js/data/skills.js" defer></script>
+<script src="js/data/achievements.js" defer></script>
+<script src="js/data/architecture-patterns.js" defer></script>
+<script src="js/utils.js" defer></script>
+<script src="js/skills-render.js" defer></script>
 <script src="js/theme.js" defer></script>
 <script src="js/nav.js" defer></script>
 <script src="js/mermaid-loader.js" defer></script>
 <script src="js/modal.js" defer></script>
 <script src="js/animations.js" defer></script>
+<script src="js/contact.js" defer></script>
 <script src="js/showcase.js" defer></script>
-<script src="js/particles.js" defer></script>
 </body>
 </html>

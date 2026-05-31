@@ -1,18 +1,24 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="dark" class="no-js">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="About Saurav Suman — Backend Engineer building scalable microservices with Java, Spring Boot, and Kafka." />
   <meta name="theme-color" content="#0a0e17" />
+  <link rel="canonical" href="https://sumanism.github.io/about.html" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <meta property="og:title" content="About | Saurav Suman" />
+  <meta property="og:description" content="Backend engineer focused on distributed systems, microservices, and production architecture." />
+  <meta property="og:url" content="https://sumanism.github.io/about.html" />
   <title>About Me | Saurav Suman</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/main.css" />
   <link rel="stylesheet" href="css/pages/about.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script>document.documentElement.classList.remove("no-js");</script>
 </head>
 <body>
 
@@ -34,12 +40,43 @@
 
   <nav class="nav" id="nav" aria-label="Primary navigation">
     <a href="index.html">Home</a>
-    <a href="index.html#projects">Work</a>
+    <a href="index.html#projects">Projects</a>
     <a href="about.html" class="active">About</a>
     <a href="resume.html">Resume</a>
-    <a href="mailto:sauravsuman11021709@gmail.com">Contact</a>
+    <div class="nav-contact">
+      <button
+        type="button"
+        class="nav-contact__trigger"
+        id="contactTrigger"
+        aria-expanded="false"
+        aria-haspopup="true"
+        aria-controls="contactMenu"
+      >
+        Contact
+      </button>
+      <div class="nav-contact__menu" id="contactMenu" role="menu" hidden>
+        <a href="tel:+919955254901" class="nav-contact__item" role="menuitem">
+          <i class="fas fa-phone" aria-hidden="true"></i>
+          <span>Call<span class="nav-contact__meta">+91 9955254901</span></span>
+        </a>
+        <a href="mailto:sauravsuman11021709@gmail.com" class="nav-contact__item" role="menuitem">
+          <i class="fas fa-envelope" aria-hidden="true"></i>
+          <span>Email<span class="nav-contact__meta">sauravsuman11021709@gmail.com</span></span>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/sauravsuman1102/"
+          class="nav-contact__item"
+          role="menuitem"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+          <span>LinkedIn</span>
+        </a>
+      </div>
+    </div>
 
-    <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle color theme">
+    <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">
       <i class="fas fa-moon" aria-hidden="true"></i>
     </button>
   </nav>
@@ -132,82 +169,7 @@
         <h2 id="skills-heading">Technologies I work with.</h2>
       </div>
 
-      <div class="skills-grid">
-        <div class="skill-card reveal">
-          <h3>Backend & Systems</h3>
-
-          <div class="skill">
-            <span>Java / OOP</span>
-            <div class="bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Java proficiency">
-              <div data-level="90"></div>
-            </div>
-          </div>
-
-          <div class="skill">
-            <span>Spring Boot / Microservices</span>
-            <div class="bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Spring Boot proficiency">
-              <div data-level="85"></div>
-            </div>
-          </div>
-
-          <div class="skill">
-            <span>Kafka / Event-driven Systems</span>
-            <div class="bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Kafka proficiency">
-              <div data-level="80"></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="skill-card reveal reveal--delay">
-          <h3>DevOps & Cloud</h3>
-
-          <div class="skill">
-            <span>Docker</span>
-            <div class="bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Docker proficiency">
-              <div data-level="80"></div>
-            </div>
-          </div>
-
-          <div class="skill">
-            <span>Kubernetes</span>
-            <div class="bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="Kubernetes proficiency">
-              <div data-level="70"></div>
-            </div>
-          </div>
-
-          <div class="skill">
-            <span>CI/CD (Jenkins)</span>
-            <div class="bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="CI/CD proficiency">
-              <div data-level="75"></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="skill-card reveal">
-          <h3>Frontend & Tools</h3>
-
-          <div class="skill">
-            <span>HTML / CSS</span>
-            <div class="bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="HTML CSS proficiency">
-              <div data-level="75"></div>
-            </div>
-          </div>
-
-          <div class="skill">
-            <span>JavaScript</span>
-            <div class="bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript proficiency">
-              <div data-level="70"></div>
-            </div>
-          </div>
-
-          <div class="skill">
-            <span>Git / GitHub</span>
-            <div class="bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Git proficiency">
-              <div data-level="85"></div>
-            </div>
-          </div>
-        </div>
-      </div>
+      <div class="skills-grid" id="about-skills-grid"></div>
     </div>
   </section>
 </main>
@@ -216,15 +178,23 @@
   <div class="container site-footer__inner">
     <p class="site-footer__note">Built by Saurav Suman · 2026</p>
     <nav class="site-footer__links" aria-label="Footer links">
-      <a href="resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="tel:+919955254901">Call</a>
       <a href="mailto:sauravsuman11021709@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/sauravsuman1102/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <a href="https://github.com/sumanism" target="_blank" rel="noopener noreferrer">GitHub</a>
     </nav>
   </div>
 </footer>
 
+<script src="js/data/skills.js" defer></script>
+<script src="js/utils.js" defer></script>
+<script src="js/skills-render.js" defer></script>
 <script src="js/theme.js" defer></script>
 <script src="js/nav.js" defer></script>
+<script src="js/contact.js" defer></script>
 <script src="js/animations.js" defer></script>
+<script src="js/about-page.js" defer></script>
 </body>
 </html>
