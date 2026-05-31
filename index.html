@@ -4,13 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Saurav Suman — Backend Engineer specializing in Java, Spring Boot, Kafka, Docker, Kubernetes, and CI/CD." />
-  <meta name="theme-color" content="#070b14" />
+  <meta name="theme-color" content="#0a0e17" />
   <title>Saurav Suman | Backend Engineer</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/pages/home.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
@@ -62,8 +63,8 @@
             src="profile.jpeg"
             alt="Portrait of Saurav Suman"
             class="profile-img"
-            width="280"
-            height="280"
+            width="260"
+            height="260"
             fetchpriority="high"
             decoding="async"
           />
@@ -71,15 +72,23 @@
       </div>
 
       <div class="hero-content">
-        <p class="hero-eyebrow">
-          Hi, I'm a <span class="text-accent">Backend Engineer</span>
+        <span class="section-label hero-label">Introduction</span>
+
+        <p class="hero-greeting">Hi, my name is <span>Saurav Suman</span>.</p>
+
+        <h1 id="hero-heading" class="hero-title">
+          I'm a <em>Backend Engineer</em>.
+        </h1>
+
+        <p class="hero-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          Building messaging platforms at Onextel
         </p>
 
-        <h1 id="hero-heading" class="hero-title">Saurav Suman</h1>
-
         <p class="hero-description">
-          I design and build scalable distributed systems with clean APIs,
-          event-driven architectures, and production-grade DevOps practices.
+          I design distributed systems with clean APIs, event-driven pipelines,
+          and production-grade infrastructure — from Spring Boot services to
+          Kubernetes deployments.
         </p>
 
         <ul class="tech-stack" aria-label="Core technologies">
@@ -96,10 +105,7 @@
             <i class="fas fa-download" aria-hidden="true"></i>
             Download Resume
           </a>
-          <a href="mailto:sauravsuman11021709@gmail.com" class="btn outline">
-            <i class="fas fa-envelope" aria-hidden="true"></i>
-            Contact
-          </a>
+          <a href="about.html" class="btn outline">Read More</a>
         </div>
 
         <div class="socials" aria-label="Social links">
@@ -118,11 +124,57 @@
         </div>
       </div>
     </div>
+
+    <p class="hero-scroll-hint" aria-hidden="true">
+      scroll
+      <span></span>
+    </p>
+  </section>
+
+  <section class="focus-section" aria-labelledby="focus-heading">
+    <div class="container">
+      <div class="section-heading reveal">
+        <span class="section-label">What I Do</span>
+        <h2 id="focus-heading">Engineering at scale, with care for the details.</h2>
+        <p>
+          I work where system design meets shipping — building backends that
+          stay reliable under real traffic.
+        </p>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-item reveal">
+          <h3>Systems</h3>
+          <p>Microservices, REST APIs, and event-driven architectures with Kafka and PostgreSQL.</p>
+        </article>
+        <article class="focus-item reveal reveal--delay">
+          <h3>DevOps</h3>
+          <p>Docker, Kubernetes, and CI/CD pipelines that keep deployments predictable.</p>
+        </article>
+        <article class="focus-item reveal reveal--delay-2">
+          <h3>Quality</h3>
+          <p>Automated testing, clean code practices, and observability in production.</p>
+        </article>
+      </div>
+    </div>
   </section>
 </main>
 
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p class="site-footer__note">Built by Saurav Suman · 2026</p>
+    <nav class="site-footer__links" aria-label="Footer links">
+      <a href="about.html">About</a>
+      <a href="resume.html">Resume</a>
+      <a href="mailto:sauravsuman11021709@gmail.com">Email</a>
+      <a href="https://github.com/sumanism" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</footer>
+
 <script src="js/theme.js" defer></script>
 <script src="js/nav.js" defer></script>
+<script src="js/animations.js" defer></script>
 <script src="js/particles.js" defer></script>
 </body>
 </html>

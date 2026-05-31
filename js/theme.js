@@ -2,7 +2,7 @@
   "use strict";
 
   const root = document.documentElement;
-  const THEME_COLORS = { dark: "#070b14", light: "#f8fafc" };
+  const THEME_COLORS = { dark: "#0a0e17", light: "#fafafa" };
 
   function applyTheme(theme) {
     root.setAttribute("data-theme", theme);

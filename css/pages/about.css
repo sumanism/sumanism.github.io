@@ -1,32 +1,30 @@
 /* ===== ABOUT PAGE ===== */
 
 .about-hero {
-  text-align: center;
-  padding-block: var(--section-padding-y) var(--space-12);
+  padding-block: var(--section-padding-y) var(--space-10);
 }
 
-.page-title {
-  font-size: var(--text-5xl);
-  background: linear-gradient(
-    135deg,
-    var(--color-text-primary),
-    var(--color-accent-hover)
-  );
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.page-subtitle {
-  margin-top: var(--space-4);
-  font-size: var(--text-lg);
-  color: var(--color-text-muted);
+.about-intro {
+  margin-top: var(--space-8);
 }
 
 .about-content {
   display: grid;
-  gap: var(--space-8);
-  padding-block: var(--space-8) var(--section-padding-y);
+  gap: var(--space-5);
+  padding-block: var(--space-6) var(--section-padding-y);
+}
+
+.page-title {
+  font-size: var(--text-5xl);
+  color: var(--color-text-primary);
+}
+
+.page-subtitle {
+  margin-top: var(--space-3);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  letter-spacing: var(--tracking-wide);
 }
 
 /* List */
@@ -36,14 +34,15 @@
   position: relative;
   padding-left: var(--space-5);
   line-height: var(--leading-relaxed);
+  font-size: var(--text-sm);
 }
 
 .focus-list li::before {
-  content: "▹";
+  content: "—";
   color: var(--color-accent);
   position: absolute;
   left: 0;
-  font-weight: 700;
+  font-weight: 400;
 }
 
 /* Skills section */
@@ -53,73 +52,41 @@
 }
 
 .skills-title {
-  text-align: center;
   font-size: var(--text-3xl);
   color: var(--color-text-primary);
-  margin-bottom: var(--space-12);
-}
-
-.skills-title span {
-  color: var(--color-accent);
+  margin-bottom: var(--space-10);
 }
 
 .skills-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: var(--space-6);
+  gap: var(--space-5);
 }
 
 @media (min-width: 640px) {
   .skills-grid {
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: var(--space-8);
+    gap: var(--space-6);
   }
-}
-
-/* Footer */
-.about-footer {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: var(--space-4) var(--space-8);
-  padding-block: var(--space-12);
-  border-top: 1px solid var(--color-border-subtle);
-}
-
-.footer-link {
-  color: var(--color-accent);
-  text-decoration: none;
-  font-weight: 600;
-  font-size: var(--text-sm);
-  transition: color var(--transition-base);
-}
-
-.footer-link:hover {
-  color: var(--color-accent-hover);
 }
 
 /* Legacy class aliases */
 .glow-text {
   font-size: var(--text-5xl);
-  background: linear-gradient(
-    135deg,
-    var(--color-text-primary),
-    var(--color-accent-hover)
-  );
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--color-text-primary);
 }
 
 .subtitle {
-  margin-top: var(--space-4);
-  font-size: var(--text-lg);
+  margin-top: var(--space-3);
+  font-size: var(--text-sm);
   color: var(--color-text-muted);
+  font-family: var(--font-mono);
+  letter-spacing: var(--tracking-wide);
 }
 
 .slide-in {
   opacity: 0;
-  transform: translateY(24px);
+  transform: translateY(20px);
   transition:
     opacity var(--transition-slow) var(--ease-out-expo),
     transform var(--transition-slow) var(--ease-out-expo);
@@ -131,5 +98,5 @@
 }
 
 .delay {
-  transition-delay: 120ms;
+  transition-delay: 100ms;
 }

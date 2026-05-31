@@ -1,0 +1,47 @@
+/* ===== HOME — FOCUS SECTION ===== */
+.focus-section {
+  padding-block: var(--section-padding-y);
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.focus-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .focus-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-5);
+  }
+}
+
+.focus-item {
+  padding: var(--space-6);
+  background: var(--color-surface-glass);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  transition:
+    border-color var(--transition-base),
+    transform var(--transition-base);
+}
+
+.focus-item:hover {
+  border-color: var(--color-border-accent);
+  transform: translateY(-2px);
+}
+
+.focus-item h3 {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  letter-spacing: var(--tracking-wide);
+  color: var(--color-accent);
+  margin-bottom: var(--space-3);
+}
+
+.focus-item p {
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+}

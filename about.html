@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="About Saurav Suman — Backend Engineer building scalable microservices with Java, Spring Boot, and Kafka." />
-  <meta name="theme-color" content="#070b14" />
+  <meta name="theme-color" content="#0a0e17" />
   <title>About Me | Saurav Suman</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -52,14 +52,24 @@
 <main id="main-content">
   <section class="about-hero">
     <div class="container container--narrow">
-      <h1 class="page-title">About Me</h1>
-      <p class="page-subtitle">Backend Engineer · Distributed Systems · Problem Solver</p>
+      <span class="section-label">About</span>
+      <h1 class="page-title">A bit about my work.</h1>
+      <p class="page-subtitle">Backend Engineer · Distributed Systems</p>
+
+      <p class="prose about-intro reveal">
+        I take pride in building backends that are reliable under load and
+        straightforward to maintain — where thoughtful system design meets
+        clean, production-ready code.
+      </p>
     </div>
   </section>
 
   <section class="about-content container container--narrow" aria-label="About sections">
     <article class="glass-card reveal">
-      <h2>Who I Am</h2>
+      <header class="glass-card__header">
+        <span class="section-label">Background</span>
+        <h2>Who I Am</h2>
+      </header>
       <p>
         I'm <strong>Saurav Suman</strong>, a Backend Engineer currently working at
         <strong>Onextel, Pune</strong>, where I design and build scalable backend
@@ -68,7 +78,10 @@
     </article>
 
     <article class="glass-card reveal reveal--delay">
-      <h2>What I Work On</h2>
+      <header class="glass-card__header">
+        <span class="section-label">Expertise</span>
+        <h2>What I Work On</h2>
+      </header>
       <p>
         I specialize in <strong>Java & Spring Boot microservices</strong>,
         clean REST API design, and event-driven architectures using Kafka and PostgreSQL.
@@ -76,7 +89,10 @@
     </article>
 
     <article class="glass-card reveal">
-      <h2>Engineering Focus</h2>
+      <header class="glass-card__header">
+        <span class="section-label">Focus</span>
+        <h2>Engineering Focus</h2>
+      </header>
       <ul class="focus-list">
         <li>Scalable Microservices & System Design</li>
         <li>OOP & Design Patterns</li>
@@ -86,7 +102,10 @@
     </article>
 
     <article class="glass-card reveal reveal--delay">
-      <h2>Side Project Highlight</h2>
+      <header class="glass-card__header">
+        <span class="section-label">Projects</span>
+        <h2>Side Project Highlight</h2>
+      </header>
       <p>
         Built an <strong>AI-powered Jenkins Failure Analyzer</strong> using Python,
         FastAPI, and RAG pipelines to automatically analyze build failures
@@ -95,7 +114,10 @@
     </article>
 
     <article class="glass-card reveal">
-      <h2>What I'm Looking For</h2>
+      <header class="glass-card__header">
+        <span class="section-label">Goals</span>
+        <h2>What I'm Looking For</h2>
+      </header>
       <p>
         I'm seeking opportunities to work on <strong>backend-heavy systems</strong>,
         contribute to production architectures, and grow as a software engineer.
@@ -105,7 +127,10 @@
 
   <section class="skills-section" aria-labelledby="skills-heading">
     <div class="container">
-      <h2 id="skills-heading" class="skills-title">Technical <span>Skills</span></h2>
+      <div class="section-heading reveal">
+        <span class="section-label">Skills</span>
+        <h2 id="skills-heading">Technologies I work with.</h2>
+      </div>
 
       <div class="skills-grid">
         <div class="skill-card reveal">
@@ -185,12 +210,18 @@
       </div>
     </div>
   </section>
-
-  <footer class="about-footer">
-    <a href="resume.pdf" class="footer-link" target="_blank" rel="noopener">View Resume</a>
-    <a href="mailto:sauravsuman11021709@gmail.com" class="footer-link">Contact Me</a>
-  </footer>
 </main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p class="site-footer__note">Built by Saurav Suman · 2026</p>
+    <nav class="site-footer__links" aria-label="Footer links">
+      <a href="resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+      <a href="mailto:sauravsuman11021709@gmail.com">Email</a>
+      <a href="https://github.com/sumanism" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</footer>
 
 <script src="js/theme.js" defer></script>
 <script src="js/nav.js" defer></script>

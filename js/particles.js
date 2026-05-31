@@ -18,7 +18,7 @@
   let width = 0;
   let height = 0;
 
-  const PARTICLE_COUNT = 48;
+  const PARTICLE_COUNT = 32;
 
   function resize() {
     const hero = canvas.closest(".hero");
@@ -55,7 +55,7 @@
 
       ctx.beginPath();
       ctx.arc(particle.x, particle.y, particle.radius, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(96, 165, 250, ${particle.opacity})`;
+      ctx.fillStyle = `rgba(94, 234, 212, ${particle.opacity * 0.6})`;
       ctx.fill();
     });
 
