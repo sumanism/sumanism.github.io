@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Saurav Suman — Backend Engineer specializing in Java, Spring Boot, Kafka, Docker, Kubernetes, and CI/CD." />
+  <meta name="description" content="Saurav Suman — Backend Engineer showcase. Distributed systems, AI platforms, and production-grade infrastructure." />
   <meta name="theme-color" content="#0a0e17" />
   <title>Saurav Suman | Backend Engineer</title>
 
@@ -34,8 +34,8 @@
 
   <nav class="nav" id="nav" aria-label="Primary navigation">
     <a href="#home" class="active">Home</a>
+    <a href="#projects">Work</a>
     <a href="about.html">About</a>
-    <a href="#" class="disabled" title="Coming soon" aria-disabled="true">Portfolio</a>
     <a href="resume.html">Resume</a>
     <a href="mailto:sauravsuman11021709@gmail.com">Contact</a>
 
@@ -50,6 +50,7 @@
 </header>
 
 <main id="main-content">
+  <!-- Hero -->
   <section class="hero" id="home" aria-labelledby="hero-heading">
     <div class="hero-bg" aria-hidden="true">
       <canvas id="particleCanvas" class="hero-particles"></canvas>
@@ -86,8 +87,8 @@
         </p>
 
         <p class="hero-description">
-          I design distributed systems with clean APIs, event-driven pipelines,
-          and production-grade infrastructure — from Spring Boot services to
+          I design distributed systems, ship AI-powered platforms, and build
+          infrastructure that holds up in production — from Kafka pipelines to
           Kubernetes deployments.
         </p>
 
@@ -101,11 +102,11 @@
         </ul>
 
         <div class="hero-actions">
-          <a href="resume.pdf" class="btn primary" download>
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="resume.pdf" class="btn outline" download>
             <i class="fas fa-download" aria-hidden="true"></i>
-            Download Resume
+            Resume
           </a>
-          <a href="about.html" class="btn outline">Read More</a>
         </div>
 
         <div class="socials" aria-label="Social links">
@@ -131,31 +132,66 @@
     </p>
   </section>
 
-  <section class="focus-section" aria-labelledby="focus-heading">
+  <!-- Featured Projects -->
+  <section class="showcase-section" id="projects" aria-labelledby="projects-heading">
     <div class="container">
-      <div class="section-heading reveal">
-        <span class="section-label">What I Do</span>
-        <h2 id="focus-heading">Engineering at scale, with care for the details.</h2>
+      <header class="showcase-section__header reveal">
+        <span class="section-label">Featured Projects</span>
+        <h2 id="projects-heading">Systems I've designed and shipped.</h2>
         <p>
-          I work where system design meets shipping — building backends that
-          stay reliable under real traffic.
+          Production backends, AI platforms, and full-stack tools — each with
+          documented architecture and clear engineering trade-offs.
         </p>
-      </div>
+      </header>
+      <div class="projects-grid" id="projects-grid"></div>
+    </div>
+  </section>
 
-      <div class="focus-grid">
-        <article class="focus-item reveal">
-          <h3>Systems</h3>
-          <p>Microservices, REST APIs, and event-driven architectures with Kafka and PostgreSQL.</p>
-        </article>
-        <article class="focus-item reveal reveal--delay">
-          <h3>DevOps</h3>
-          <p>Docker, Kubernetes, and CI/CD pipelines that keep deployments predictable.</p>
-        </article>
-        <article class="focus-item reveal reveal--delay-2">
-          <h3>Quality</h3>
-          <p>Automated testing, clean code practices, and observability in production.</p>
-        </article>
-      </div>
+  <!-- Experience Timeline -->
+  <section class="showcase-section" id="experience" aria-labelledby="experience-heading">
+    <div class="container container--narrow">
+      <header class="showcase-section__header reveal">
+        <span class="section-label">Experience</span>
+        <h2 id="experience-heading">Where I've built and learned.</h2>
+        <p>Production engineering at scale, plus independent AI and platform projects.</p>
+      </header>
+      <div class="timeline" id="experience-timeline"></div>
+    </div>
+  </section>
+
+  <!-- Skills Dashboard -->
+  <section class="showcase-section" id="skills" aria-labelledby="skills-heading">
+    <div class="container">
+      <header class="showcase-section__header reveal">
+        <span class="section-label">Skills Dashboard</span>
+        <h2 id="skills-heading">Technology depth across the stack.</h2>
+        <p>Backend systems, cloud infrastructure, DevOps, data stores, and AI/ML integration.</p>
+      </header>
+      <div class="skills-dashboard" id="skills-dashboard"></div>
+    </div>
+  </section>
+
+  <!-- Architecture Showcase -->
+  <section class="showcase-section" id="architecture" aria-labelledby="architecture-heading">
+    <div class="container container--narrow">
+      <header class="showcase-section__header reveal">
+        <span class="section-label">Architecture</span>
+        <h2 id="architecture-heading">Patterns I apply in production.</h2>
+        <p>Expand each pattern to explore system diagrams and design rationale.</p>
+      </header>
+      <div class="arch-grid" id="architecture-patterns"></div>
+    </div>
+  </section>
+
+  <!-- Technical Achievements -->
+  <section class="showcase-section" id="achievements" aria-labelledby="achievements-heading">
+    <div class="container">
+      <header class="showcase-section__header reveal">
+        <span class="section-label">Impact</span>
+        <h2 id="achievements-heading">Technical achievements at a glance.</h2>
+        <p>Measurable outcomes from production work and shipped side projects.</p>
+      </header>
+      <div class="achievements-grid" id="achievements-grid"></div>
     </div>
   </section>
 </main>
@@ -164,17 +200,39 @@
   <div class="container site-footer__inner">
     <p class="site-footer__note">Built by Saurav Suman · 2026</p>
     <nav class="site-footer__links" aria-label="Footer links">
+      <a href="#projects">Projects</a>
       <a href="about.html">About</a>
       <a href="resume.html">Resume</a>
-      <a href="mailto:sauravsuman11021709@gmail.com">Email</a>
       <a href="https://github.com/sumanism" target="_blank" rel="noopener noreferrer">GitHub</a>
     </nav>
   </div>
 </footer>
 
+<!-- Architecture Modal -->
+<dialog class="arch-modal" id="archModal" aria-labelledby="archModalTitle">
+  <div class="arch-modal__header">
+    <div>
+      <h2 class="arch-modal__title" id="archModalTitle" data-modal-title>Project</h2>
+      <p class="arch-modal__subtitle" data-modal-subtitle></p>
+    </div>
+    <button type="button" class="arch-modal__close" data-modal-close aria-label="Close architecture details">
+      <i class="fas fa-times" aria-hidden="true"></i>
+    </button>
+  </div>
+  <div class="arch-modal__body" data-modal-body></div>
+</dialog>
+
+<script src="js/data/projects.js"></script>
+<script src="js/data/experience.js"></script>
+<script src="js/data/skills.js"></script>
+<script src="js/data/achievements.js"></script>
+<script src="js/data/architecture-patterns.js"></script>
 <script src="js/theme.js" defer></script>
 <script src="js/nav.js" defer></script>
+<script src="js/mermaid-loader.js" defer></script>
+<script src="js/modal.js" defer></script>
 <script src="js/animations.js" defer></script>
+<script src="js/showcase.js" defer></script>
 <script src="js/particles.js" defer></script>
 </body>
 </html>

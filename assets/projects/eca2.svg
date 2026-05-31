@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" fill="none" role="img" aria-label="ECA2 CDP - customer data platform">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0a0e17"/>
+      <stop offset="0.5" stop-color="#0c1222"/>
+      <stop offset="1" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#151b28"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ai" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(620 160) rotate(90) scale(80)">
+      <stop stop-color="#5eead4" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="620" cy="160" r="80" fill="url(#ai)"/>
+  <!-- Metric cards -->
+  <rect x="48" y="56" width="200" height="112" rx="12" fill="url(#card)" stroke="#5eead4" stroke-opacity="0.2" stroke-width="1"/>
+  <rect x="68" y="80" width="64" height="8" rx="4" fill="#334155"/>
+  <rect x="68" y="108" width="120" height="20" rx="4" fill="#5eead4" opacity="0.9"/>
+  <rect x="68" y="138" width="88" height="6" rx="3" fill="#475569"/>
+  <rect x="272" y="56" width="200" height="112" rx="12" fill="url(#card)" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="1"/>
+  <rect x="292" y="80" width="64" height="8" rx="4" fill="#334155"/>
+  <rect x="292" y="108" width="100" height="20" rx="4" fill="#38bdf8" opacity="0.75"/>
+  <rect x="292" y="138" width="88" height="6" rx="3" fill="#475569"/>
+  <rect x="496" y="56" width="256" height="112" rx="12" fill="url(#card)" stroke="#5eead4" stroke-opacity="0.15" stroke-width="1"/>
+  <rect x="516" y="80" width="64" height="8" rx="4" fill="#334155"/>
+  <path d="M516 120h200" stroke="url(#line)" stroke-width="2"/>
+  <path d="M516 120 L540 108 L564 128 L600 96 L640 118 L680 100 L716 124" stroke="#5eead4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Segment funnel -->
+  <rect x="48" y="200" width="704" height="220" rx="14" fill="#111827" stroke="#5eead4" stroke-opacity="0.16" stroke-width="1"/>
+  <rect x="72" y="224" width="120" height="8" rx="4" fill="#475569"/>
+  <path d="M120 260 L320 260 L280 320 L160 320 Z" fill="#2dd4bf" opacity="0.15" stroke="#5eead4" stroke-opacity="0.35" stroke-width="1"/>
+  <path d="M160 320 L400 320 L360 380 L200 380 Z" fill="#2dd4bf" opacity="0.22" stroke="#5eead4" stroke-opacity="0.4" stroke-width="1"/>
+  <path d="M200 380 L480 380 L440 440 L240 440 Z" fill="#2dd4bf" opacity="0.32" stroke="#5eead4" stroke-opacity="0.5" stroke-width="1"/>
+  <!-- AI assistant panel -->
+  <rect x="480" y="248" width="248" height="148" rx="12" fill="#0a0e17" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1"/>
+  <circle cx="512" cy="280" r="16" fill="#2dd4bf" opacity="0.85"/>
+  <path d="M506 280h12M512 274v12" stroke="#0a0e17" stroke-width="2" stroke-linecap="round"/>
+  <rect x="540" y="272" width="160" height="8" rx="4" fill="#5eead4" opacity="0.7"/>
+  <rect x="540" y="288" width="120" height="6" rx="3" fill="#334155"/>
+  <rect x="500" y="316" width="208" height="56" rx="8" fill="#151b28" stroke="#5eead4" stroke-opacity="0.12" stroke-width="1"/>
+  <rect x="516" y="332" width="140" height="6" rx="3" fill="#475569"/>
+  <rect x="516" y="348" width="100" height="6" rx="3" fill="#334155"/>
+  <rect x="516" y="364" width="60" height="6" rx="3" fill="#334155" opacity="0.6"/>
+  <!-- Flow nodes -->
+  <circle cx="640" cy="440" r="8" fill="#5eead4"/>
+  <circle cx="680" cy="420" r="6" fill="#38bdf8" opacity="0.7"/>
+  <circle cx="720" cy="440" r="8" fill="#2dd4bf" opacity="0.8"/>
+  <path d="M640 440 L680 420 L720 440" stroke="#5eead4" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 4"/>
+</svg>
