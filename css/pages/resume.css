@@ -1,0 +1,61 @@
+/* ===== RESUME PAGE ===== */
+.resume-page {
+  padding-block: var(--section-padding-y);
+}
+
+.resume-header {
+  text-align: center;
+  margin-bottom: var(--space-10);
+}
+
+.resume-header h1 {
+  font-size: var(--text-5xl);
+  background: linear-gradient(
+    135deg,
+    var(--color-text-primary),
+    var(--color-accent-hover)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: var(--space-3);
+}
+
+.resume-header p {
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-6);
+}
+
+.resume-viewer {
+  background: var(--color-surface-glass);
+  backdrop-filter: blur(var(--blur-glass));
+  -webkit-backdrop-filter: blur(var(--blur-glass));
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  box-shadow: var(--shadow-glass);
+  transition: border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.resume-viewer:hover {
+  border-color: var(--color-border-accent);
+  box-shadow: var(--shadow-md);
+}
+
+.resume-viewer iframe {
+  width: 100%;
+  height: min(85vh, 900px);
+  border: none;
+  border-radius: var(--radius-md);
+  background: #fff;
+}
+
+@media (max-width: 640px) {
+  .resume-viewer {
+    padding: var(--space-2);
+  }
+
+  .resume-viewer iframe {
+    height: 75vh;
+  }
+}

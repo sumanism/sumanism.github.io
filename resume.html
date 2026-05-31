@@ -2,63 +2,77 @@
 <html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Resume of Saurav Suman — Backend Engineer with experience in Java, Spring Boot, and cloud-native systems." />
+  <meta name="theme-color" content="#070b14" />
   <title>Resume | Saurav Suman</title>
 
-  <!-- Global Styles -->
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/style.css">
-
-  <!-- Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/pages/resume.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
 
-<!-- HEADER (same as other pages) -->
-<header class="header">
-  <div class="logo">
-    <span class="logo-circle">S</span>
-    <span>Saurav Suman</span>
-  </div>
+<a class="skip-link" href="#main-content">Skip to content</a>
 
-  <nav class="nav">
+<div class="page-bg" aria-hidden="true">
+  <div class="page-bg__grid"></div>
+  <div class="page-bg__orb page-bg__orb--1"></div>
+  <div class="page-bg__orb page-bg__orb--2"></div>
+</div>
+
+<header class="header">
+  <a href="index.html" class="logo" aria-label="Saurav Suman — Home">
+    <span class="logo-circle" aria-hidden="true">S</span>
+    <span>Saurav Suman</span>
+  </a>
+
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+  <nav class="nav" id="nav" aria-label="Primary navigation">
     <a href="index.html">Home</a>
     <a href="about.html">About</a>
+    <a href="#" class="disabled" title="Coming soon" aria-disabled="true">Portfolio</a>
     <a href="resume.html" class="active">Resume</a>
     <a href="mailto:sauravsuman11021709@gmail.com">Contact</a>
 
-    <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
-      <i class="fas fa-moon"></i>
+    <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle color theme">
+      <i class="fas fa-moon" aria-hidden="true"></i>
     </button>
   </nav>
 
-  <div class="menu-toggle" id="menuToggle">
-    <i class="fas fa-bars"></i>
-  </div>
+  <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+    <i class="fas fa-bars" aria-hidden="true"></i>
+  </button>
 </header>
 
-<!-- RESUME PAGE -->
-<section class="resume-page">
-  <div class="resume-header">
-    <h1>Resume</h1>
-    <p>Software Engineer · Backend Systems</p>
+<main id="main-content">
+  <section class="resume-page container">
+    <div class="resume-header reveal">
+      <h1>Resume</h1>
+      <p>Backend Engineer · Distributed Systems</p>
 
-    <a href="resume.pdf" download class="btn primary">
-      <i class="fas fa-download"></i> Download PDF
-    </a>
-  </div>
+      <a href="resume.pdf" download class="btn primary">
+        <i class="fas fa-download" aria-hidden="true"></i>
+        Download PDF
+      </a>
+    </div>
 
-  <div class="resume-viewer">
-    <iframe 
-      src="resume.pdf"
-      title="Saurav Suman Resume"
-      loading="lazy">
-    </iframe>
-  </div>
-</section>
+    <div class="resume-viewer reveal reveal--delay">
+      <iframe
+        src="resume.pdf"
+        title="Saurav Suman Resume PDF"
+        loading="lazy"
+      ></iframe>
+    </div>
+  </section>
+</main>
 
-<!-- Scripts -->
-<script src="js/theme.js"></script>
-<script src="js/script.js"></script>
+<script src="js/theme.js" defer></script>
+<script src="js/nav.js" defer></script>
+<script src="js/animations.js" defer></script>
 </body>
 </html>

@@ -2,169 +2,198 @@
 <html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Saurav Suman — Backend Engineer building scalable microservices with Java, Spring Boot, and Kafka." />
+  <meta name="theme-color" content="#070b14" />
   <title>About Me | Saurav Suman</title>
 
-  <!-- Global + Page Styles -->
-  <link rel="stylesheet" href="css/base.css"/>
-  <link rel="stylesheet" href="css/about.css"/>
-  <link rel="stylesheet" href="css/style.css">
-
-  <!-- Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/pages/about.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
 
-<header class="header">
-  <div class="logo">
-    <span class="logo-circle">S</span>
-    <span>Saurav Suman</span>
-  </div>
+<a class="skip-link" href="#main-content">Skip to content</a>
 
-  <nav class="nav">
+<div class="page-bg" aria-hidden="true">
+  <div class="page-bg__grid"></div>
+  <div class="page-bg__orb page-bg__orb--1"></div>
+  <div class="page-bg__orb page-bg__orb--2"></div>
+</div>
+
+<header class="header">
+  <a href="index.html" class="logo" aria-label="Saurav Suman — Home">
+    <span class="logo-circle" aria-hidden="true">S</span>
+    <span>Saurav Suman</span>
+  </a>
+
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+  <nav class="nav" id="nav" aria-label="Primary navigation">
     <a href="index.html">Home</a>
     <a href="about.html" class="active">About</a>
+    <a href="#" class="disabled" title="Coming soon" aria-disabled="true">Portfolio</a>
     <a href="resume.html">Resume</a>
     <a href="mailto:sauravsuman11021709@gmail.com">Contact</a>
 
-    <!-- Theme Toggle -->
-    <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
-      <i class="fas fa-moon"></i>
+    <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle color theme">
+      <i class="fas fa-moon" aria-hidden="true"></i>
     </button>
   </nav>
 
-  <div class="menu-toggle" id="menuToggle">
-    <i class="fas fa-bars"></i>
-  </div>
+  <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+    <i class="fas fa-bars" aria-hidden="true"></i>
+  </button>
 </header>
 
+<main id="main-content">
+  <section class="about-hero">
+    <div class="container container--narrow">
+      <h1 class="page-title">About Me</h1>
+      <p class="page-subtitle">Backend Engineer · Distributed Systems · Problem Solver</p>
+    </div>
+  </section>
 
-<section class="about-hero">
-  <h1 class="glow-text">About Me</h1>
-  <p class="subtitle">Software Engineer · Backend Systems · Problem Solver</p>
-</section>
+  <section class="about-content container container--narrow" aria-label="About sections">
+    <article class="glass-card reveal">
+      <h2>Who I Am</h2>
+      <p>
+        I'm <strong>Saurav Suman</strong>, a Backend Engineer currently working at
+        <strong>Onextel, Pune</strong>, where I design and build scalable backend
+        systems for real-time messaging platforms.
+      </p>
+    </article>
 
-<section class="about-content">
+    <article class="glass-card reveal reveal--delay">
+      <h2>What I Work On</h2>
+      <p>
+        I specialize in <strong>Java & Spring Boot microservices</strong>,
+        clean REST API design, and event-driven architectures using Kafka and PostgreSQL.
+      </p>
+    </article>
 
-  <div class="glass-card slide-in">
-    <h2>Who I Am</h2>
-    <p>
-      I’m <strong>Saurav Suman</strong>, a Software Engineer currently working at
-      <strong>Onextel, Pune</strong>, where I design and build scalable backend
-      systems for real-time messaging platforms.
-    </p>
-  </div>
+    <article class="glass-card reveal">
+      <h2>Engineering Focus</h2>
+      <ul class="focus-list">
+        <li>Scalable Microservices & System Design</li>
+        <li>OOP & Design Patterns</li>
+        <li>Low-latency backend APIs</li>
+        <li>CI/CD & Docker-based deployments</li>
+      </ul>
+    </article>
 
-  <div class="glass-card slide-in delay">
-    <h2>What I Work On</h2>
-    <p>
-      I specialize in <strong>Java & Spring Boot microservices</strong>,
-      clean REST API design, and event-driven architectures using Kafka and PostgreSQL.
-    </p>
-  </div>
+    <article class="glass-card reveal reveal--delay">
+      <h2>Side Project Highlight</h2>
+      <p>
+        Built an <strong>AI-powered Jenkins Failure Analyzer</strong> using Python,
+        FastAPI, and RAG pipelines to automatically analyze build failures
+        and generate actionable diagnostics.
+      </p>
+    </article>
 
-  <div class="glass-card slide-in">
-    <h2>Engineering Focus</h2>
-    <ul class="focus-list">
-      <li>Scalable Microservices & System Design</li>
-      <li>OOP & Design Patterns</li>
-      <li>Low-latency backend APIs</li>
-      <li>CI/CD & Docker-based deployments</li>
-    </ul>
-  </div>
+    <article class="glass-card reveal">
+      <h2>What I'm Looking For</h2>
+      <p>
+        I'm seeking opportunities to work on <strong>backend-heavy systems</strong>,
+        contribute to production architectures, and grow as a software engineer.
+      </p>
+    </article>
+  </section>
 
-  <div class="glass-card slide-in delay">
-    <h2>Side Project Highlight</h2>
-    <p>
-      Built an <strong>AI-powered Jenkins Failure Analyzer</strong> using Python,
-      FastAPI, and RAG pipelines to automatically analyze build failures
-      and generate actionable diagnostics.
-    </p>
-  </div>
+  <section class="skills-section" aria-labelledby="skills-heading">
+    <div class="container">
+      <h2 id="skills-heading" class="skills-title">Technical <span>Skills</span></h2>
 
-  <div class="glass-card slide-in">
-    <h2>What I’m Looking For</h2>
-    <p>
-      I’m seeking opportunities to work on <strong>backend-heavy systems</strong>,
-      contribute to production architectures, and grow as a software engineer.
-    </p>
-  </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <h3>Backend & Systems</h3>
 
-</section>
+          <div class="skill">
+            <span>Java / OOP</span>
+            <div class="bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Java proficiency">
+              <div data-level="90"></div>
+            </div>
+          </div>
 
-<section class="skills-section">
-  <h2 class="skills-title">Technical Skills</h2>
+          <div class="skill">
+            <span>Spring Boot / Microservices</span>
+            <div class="bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Spring Boot proficiency">
+              <div data-level="85"></div>
+            </div>
+          </div>
 
-  <div class="skills-grid">
+          <div class="skill">
+            <span>Kafka / Event-driven Systems</span>
+            <div class="bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Kafka proficiency">
+              <div data-level="80"></div>
+            </div>
+          </div>
+        </div>
 
-    <div class="skill-card">
-      <h3>Backend & Systems</h3>
+        <div class="skill-card reveal reveal--delay">
+          <h3>DevOps & Cloud</h3>
 
-      <div class="skill">
-        <span>Java / OOP</span>
-        <div class="bar"><div data-level="90"></div></div>
-      </div>
+          <div class="skill">
+            <span>Docker</span>
+            <div class="bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Docker proficiency">
+              <div data-level="80"></div>
+            </div>
+          </div>
 
-      <div class="skill">
-        <span>Spring Boot / Microservices</span>
-        <div class="bar"><div data-level="85"></div></div>
-      </div>
+          <div class="skill">
+            <span>Kubernetes</span>
+            <div class="bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="Kubernetes proficiency">
+              <div data-level="70"></div>
+            </div>
+          </div>
 
-      <div class="skill">
-        <span>Kafka / Event-driven Systems</span>
-        <div class="bar"><div data-level="80"></div></div>
+          <div class="skill">
+            <span>CI/CD (Jenkins)</span>
+            <div class="bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="CI/CD proficiency">
+              <div data-level="75"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <h3>Frontend & Tools</h3>
+
+          <div class="skill">
+            <span>HTML / CSS</span>
+            <div class="bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="HTML CSS proficiency">
+              <div data-level="75"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <span>JavaScript</span>
+            <div class="bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript proficiency">
+              <div data-level="70"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <span>Git / GitHub</span>
+            <div class="bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Git proficiency">
+              <div data-level="85"></div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
+  </section>
 
-    <div class="skill-card">
-      <h3>DevOps & Cloud</h3>
+  <footer class="about-footer">
+    <a href="resume.pdf" class="footer-link" target="_blank" rel="noopener">View Resume</a>
+    <a href="mailto:sauravsuman11021709@gmail.com" class="footer-link">Contact Me</a>
+  </footer>
+</main>
 
-      <div class="skill">
-        <span>Docker</span>
-        <div class="bar"><div data-level="80"></div></div>
-      </div>
-
-      <div class="skill">
-        <span>Kubernetes</span>
-        <div class="bar"><div data-level="70"></div></div>
-      </div>
-
-      <div class="skill">
-        <span>CI/CD (Jenkins)</span>
-        <div class="bar"><div data-level="75"></div></div>
-      </div>
-    </div>
-
-    <div class="skill-card">
-      <h3>Frontend & Tools</h3>
-
-      <div class="skill">
-        <span>HTML / CSS</span>
-        <div class="bar"><div data-level="75"></div></div>
-      </div>
-
-      <div class="skill">
-        <span>JavaScript</span>
-        <div class="bar"><div data-level="70"></div></div>
-      </div>
-
-      <div class="skill">
-        <span>Git / GitHub</span>
-        <div class="bar"><div data-level="85"></div></div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-
-<footer class="about-footer">
-  <a href="resume.pdf" target="_blank" class="footer-link">View Resume</a>
-  <a href="mailto:sauravsuman11021709@gmail.com" class="footer-link">Contact Me</a>
-</footer>
-
-<!-- Scripts -->
-<script src="js/theme.js"></script>
-<script src="js/about.js"></script>
+<script src="js/theme.js" defer></script>
+<script src="js/nav.js" defer></script>
+<script src="js/animations.js" defer></script>
 </body>
 </html>
